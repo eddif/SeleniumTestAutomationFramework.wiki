@@ -1,5 +1,3 @@
-# When I Work Test Automation Demo
-
 Required: 
 
 * Firefox installed
